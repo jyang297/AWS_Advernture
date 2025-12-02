@@ -1,4 +1,4 @@
-AWS Adventure: vLLM on AWS
+AWS Adventure: AI, vLLM and More on AWS
 ==========================
 
 This repo is a guided adventure for learning AWS (cloud practitioner → practitioner/senior) with an AI focus using vLLM and Bedrock. Each module follows a **Guide → Challenge → Solution** flow and uses Terraform for all AWS changes—no console clicking required.
